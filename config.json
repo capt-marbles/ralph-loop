@@ -1,0 +1,9 @@
+{
+  "name": "ralph-loop",
+  "version": "1.0.0",
+  "description": "Ralph Loop - autonomous agent retry until success",
+  "skills": ["ralph-loop"],
+  "commands": {
+    "ralph": "Run a Ralph Loop task"
+  }
+}
